@@ -1,0 +1,115 @@
+{
+    "AFUONA_66T8XRCH4C5UGGI": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 1,
+        "used_by": [
+            "8009942833"
+        ],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565,
+        "used_at": "2026-07-02T00:00:20.258058"
+    },
+    "AFUONA_K1TKKJW5F1KLVD3": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_TS9A21BYFX60AET": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_1JHSMPZPEZ4JZN7": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_ZTGYSLB2EC5BYJ1": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_DBUHNT82L5114JW": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_4KIAP8NVS74YH91": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_01F2QL2YXO9JI1Y": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_8IOYSSOXK8GLVBX": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_NX7WN8L1H9RR694": {
+        "type": "time_limit",
+        "hours": 24,
+        "expiry": "2026-07-02T23:59:54.661101",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-01T23:59:54.661101",
+        "created_by": 8756084565
+    },
+    "AFUONA_OVAFYKA2NORR3J9": {
+        "type": "time_limit",
+        "hours": 99,
+        "expiry": "2026-07-06T04:37:14.853056",
+        "user_limit": 1,
+        "used_count": 0,
+        "used_by": [],
+        "created_at": "2026-07-02T01:37:14.853056",
+        "created_by": 8756084565
+    }
+}
